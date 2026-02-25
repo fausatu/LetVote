@@ -1,0 +1,47 @@
+# Node modules
+**/node_modules/
+
+# Env / secrets
+.env
+.env.*.local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Coverage
+coverage/
+
+# Caches
+.cache/
+.parcel-cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Misc
+*.pem
+*.key
+
+# Optional: ignore local IDE workspace and OS files at repo root
+.env.local
+.vscode/EXPLICATION.md
+FICHE_TECHNIQUE.md
+Guide_React_Next.md
+MODIFICATIONS.md
+PHOTOS_GUIDE.md
