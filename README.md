@@ -69,11 +69,32 @@ npm start
 ```
 LetVote/
 ├── backend/
-│   └── server.js
+│   ├── auth.js
+│   ├── server.js
+│   └── vote.js
 ├── frontend/
+│   └── src/
+│       ├── AdminCandidates.js
+│       ├── App.js
+│       ├── Login.js
+│       ├── Register.js
+│       ├── ResultsLive.js
+│       ├── Status.js
+│       └── VoteForm.js
 ├── database/
 │   ├── schema.sql
 │   ├── insert_candidates.sql
-│   └── ...
+│   ├── add_photo_column.sql
+│   └── fix_duplicate_votes.sql
 └── README.md
 ```
+
+## Organisation Git recommandée
+
+Le projet peut être organisé par fonctionnalité dans des branches distinctes :
+
+- `feature/auth` : authentification utilisateur
+- `feature/vote` : gestion du vote et des candidats
+- `feature/frontend` : interface React et affichage des pages
+- `feature/database` : schéma SQL et données initiales
+- `feature/docs` : documentation et règles de dépôt
