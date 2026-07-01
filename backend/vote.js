@@ -24,7 +24,10 @@ router.post('/candidates', (req, res) => {
   const { label, photo_url } = req.body;
   if (!label) return res.status(400).json({ error: 'Label requis' });
   db.query('INSERT INTO choices (label, photo_url) VALUES (?, ?)', [label, photo_url || null], (err, result) => {
-    if (err) return res.status(500).json({ error: 'Erreur serveur' });
+    if (err) {
+      console.error('POST /api/vote/candidates error:', err);
+      return res.status(500).json({ error: 'Erreur serveur', details: err.sqlMessage || err.message });
+    }
     res.json({ success: true, id: result.insertId });
   });
 });
